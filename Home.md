@@ -25,4 +25,34 @@ Python 3.9.13 | Python tulkki ja kehitystyökalut | [Python](https://www.python.
 
 ![Työpöydän kuvakkeet](https://user-images.githubusercontent.com/101090056/186352762-ee2ab33f-b034-4f6c-bc93-250ef4e9dc15.png)
 
+Python-sovelluksia rakennettaessa kannattaa luoda virtuaaliympäristö, jolloin sovelluksella on oma erillinen Python-tulkki ja siihen liittyvät kirjastot. Virtuaaliympäristö luodaan komennolla: `python -m venv venv`.
+
+```python
+ MAIN APPLICATION 
+
+# Ask user name
+firstName = 'Mika'
+likeCats = input('Pidätkö kissoista? (k/e)')
+print('Morjensta', firstName)
+
+if likeCats == 'k':
+    print('Olet kissaihminen')
+
+def nameLength(name):
+    """Calculates length of the name
+
+    Args:
+        name (str): name of the person
+
+    Returns:
+        int: length of the name 
+    """
+    length = len(name)
+    return length
+
+# Calculate name lenght
+length = nameLength(firstName)
+print(firstName, 'sanassa on', length, 'kirjainta')
+```
+
 
