@@ -26,5 +26,3 @@ Python 3.9.13 | Python tulkki ja kehitystyökalut | [Python](https://www.python.
 ![Työpöydän kuvakkeet](https://user-images.githubusercontent.com/101090056/186352762-ee2ab33f-b034-4f6c-bc93-250ef4e9dc15.png)
 
 
-
-
