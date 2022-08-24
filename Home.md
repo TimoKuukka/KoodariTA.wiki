@@ -14,8 +14,8 @@ Käyttöjärjestelmä (OS) | Windows 10 Enterprise 64 bit 21H2
 
 | Sovellus | Käyttötarkoitus | Latauslinkki |
 |---|---|---|
-Mozilla FireFox | selain | [Mozilla](https://www.mozilla.org/fi/firefox/new/)
-Google Chrome | selain |[Chrome](https://www.google.com/chrome/?brand=YTUH&gclid=EAIaIQobChMI0-S0zeve-QIVGwCiAx1hVAaEEAAYASAAEgJgCPD_BwE&gclsrc=aw.ds)
+Mozilla FireFox | Selain | [Mozilla](https://www.mozilla.org/fi/firefox/new/)
+Google Chrome | Selain |[Chrome](https://www.google.com/chrome/?brand=YTUH&gclid=EAIaIQobChMI0-S0zeve-QIVGwCiAx1hVAaEEAAYASAAEgJgCPD_BwE&gclsrc=aw.ds)
 Github desktop | Graafinen versiohallinta | [Github](https://desktop.github.com/)
 Git | Versiohallinnan ydintoiminnot | [Git](https://git-scm.com/download/win)
 Draw.io | ICT-kaavioiden piirtäminen | [Draw.io](https://draw-io.en.download.it/)
