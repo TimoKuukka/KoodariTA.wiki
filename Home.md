@@ -19,10 +19,12 @@ Google Chrome | selain |[Chrome](https://www.google.com/chrome/?brand=YTUH&gclid
 Github desktop | Graafinen versiohallinta | [Github](https://desktop.github.com/)
 Git | Versiohallinnan ydintoiminnot | [Git](https://git-scm.com/download/win)
 Draw.io | ICT-kaavioiden piirtäminen | [Draw.io](https://draw-io.en.download.it/)
-Visual Studio | Ohejlmistoeditori | [Visual Studio](https://code.visualstudio.com/download)
+Visual Studio | Ohjelmistoeditori | [Visual Studio](https://code.visualstudio.com/download)
 ShareX | Kuvaruutukaappausten tekeminen ja muokkaaminen | [ShareX](https://getsharex.com/)
 Python 3.9.13 | Python tulkki ja kehitystyökalut | [Python](https://www.python.org/downloads/release/python-3913/)
 
-[VSCode-Python](https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python/wiki)
+![Työpöydän kuvakkeet](https://user-images.githubusercontent.com/101090056/186352762-ee2ab33f-b034-4f6c-bc93-250ef4e9dc15.png)
+
+
 
 
